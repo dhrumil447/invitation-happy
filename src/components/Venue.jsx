@@ -111,7 +111,7 @@ export default function Venue() {
           </div>
 
           {/* Monochrome-styled Google Map */}
-          <div className="md:col-span-7 border border-ivory/20 overflow-hidden bg-[#121212]">
+          <div className="md:col-span-7 border border-ivory/20 overflow-hidden bg-[#361622]">
             <iframe
               title={`Map of ${weddingConfig.venueName}`}
               src={embedUrl}

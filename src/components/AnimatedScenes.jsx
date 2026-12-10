@@ -12,7 +12,7 @@ function AnimatedEventImage({ src, alt, dark = false }) {
   return (
     <div
       className={`relative w-full h-[240px] sm:h-[290px] overflow-hidden ${
-        dark ? 'bg-ink' : 'bg-[#F2EFE9]'
+        dark ? 'bg-ink' : 'bg-[#F5E7E2]'
       }`}
     >
       <motion.img

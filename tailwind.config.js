@@ -4,12 +4,17 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Palette sampled from the couple's photo (Blush Ivory + Deep Plum + Dusty Rose)
-        ivory: '#FCF8F7',
-        ink: '#2A131C',
-        stone: '#78636A',
-        hairline: '#EADEE0',
-        champagne: '#C68B96',
+        // Palette sampled from the couple's outfits:
+        // Bride's Blush-Peach Suit + Rani Pink Border & Groom's Deep Wine Shirt + Taupe Trousers
+        ivory: '#FDF5F2',
+        ink: '#48202F',
+        stone: '#7D6D69',
+        hairline: '#EADCD7',
+        champagne: '#D64B7A',
+        blush: '#F4D8CF',
+        rani: '#E0286B',
+        taupe: '#C5B9B4',
+        plum: '#48202F',
       },
       fontFamily: {
         serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],

@@ -11,8 +11,8 @@
 
   body {
     font-family: 'Inter', system-ui, sans-serif;
-    background-color: #FCF8F7;
-    color: #2A131C;
+    background-color: #FDF5F2;
+    color: #48202F;
     overflow-x: hidden;
     min-height: 100dvh;
     padding-top: env(safe-area-inset-top);
@@ -22,21 +22,21 @@
   }
 }
 
-/* Subtle blush-ivory paper grain */
+/* Subtle blush-peach paper grain */
 .ivory-paper {
-  background-color: #FCF8F7;
-  background-image: radial-gradient(rgba(42, 19, 28, 0.025) 1px, transparent 0);
+  background-color: #FDF5F2;
+  background-image: radial-gradient(rgba(72, 32, 47, 0.03) 1px, transparent 0);
   background-size: 24px 24px;
 }
 
 .editorial-rule {
   height: 1px;
-  background-color: #EADEE0;
+  background-color: #EADCD7;
 }
 
 .editorial-rule-dark {
   height: 1px;
-  background-color: rgba(252, 248, 247, 0.14);
+  background-color: rgba(253, 245, 242, 0.16);
 }
 
 /* Horizontal scrolling marketing bar in header */

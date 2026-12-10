@@ -28,7 +28,7 @@ export default function CoupleSection() {
 
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
           {/* Animated Editorial Composition */}
-          <div className="md:col-span-8 border border-ivory/15 bg-[#1C1C1C]">
+          <div className="md:col-span-8 border border-ivory/15 bg-[#361622]">
             <CoupleArt
               groomName={weddingConfig.groomName}
               brideName={weddingConfig.brideName}

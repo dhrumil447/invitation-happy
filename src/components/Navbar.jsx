@@ -7,7 +7,7 @@ const NAV_ITEMS = [
   { id: 'couple', label: 'The Couple' },
   { id: 'events', label: 'Events' },
   { id: 'venue', label: 'Venue' },
-  { id: 'rsvp', label: 'RSVP' },
+  { id: 'rsvp', label: 'Save' },
 ];
 
 export default function Navbar({ isPlaying, hasAudioError, onToggleMusic }) {

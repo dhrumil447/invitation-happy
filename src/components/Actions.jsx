@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { CalendarPlus, Check, MessageCircle, Share2 } from 'lucide-react';
+import { CalendarPlus, Check, Share2 } from 'lucide-react';
 import { weddingConfig } from '../config';
 
 const EASE = [0.22, 1, 0.36, 1];
@@ -50,11 +50,6 @@ export default function Actions() {
     showToast('Calendar invite downloaded');
   };
 
-  const whatsappText = encodeURIComponent(
-    `Namaste! We are delighted to RSVP for the wedding of ${weddingConfig.groomName} & ${weddingConfig.brideName} on 09 Feb 2027.\n\nVenue: ${weddingConfig.venueName}\nLocation: ${weddingConfig.mapsLink}`
-  );
-  const whatsappUrl = `https://wa.me/${weddingConfig.whatsappNumber}?text=${whatsappText}`;
-
   const handleShare = async () => {
     const shareData = {
       title: `${weddingConfig.groomName} & ${weddingConfig.brideName}`,
@@ -89,45 +84,33 @@ export default function Actions() {
         className="max-w-lg mx-auto text-center"
       >
         <p className="text-[11px] uppercase tracking-[0.28em] text-stone mb-3">
-          Kindly Respond
+          Save The Date
         </p>
         <h3 className="font-serif text-3xl sm:text-4xl font-normal tracking-[0.06em] uppercase text-ink mb-4">
-          RSVP
+          Save &amp; Share
         </h3>
         <p className="text-sm text-stone mb-10">
           Your presence and blessings mean the world to us.
         </p>
 
-        <div className="space-y-3">
-          <a
-            href={whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-full min-h-[50px] px-6 py-3 bg-ink text-ivory text-[11px] uppercase tracking-[0.24em] font-medium flex items-center justify-center gap-2.5 hover:bg-champagne hover:text-ink transition-colors"
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <button
+            type="button"
+            onClick={handleDownloadIcs}
+            className="min-h-[48px] px-5 py-3 bg-ink text-ivory text-[11px] uppercase tracking-[0.2em] flex items-center justify-center gap-2 hover:bg-champagne hover:text-ink transition-colors"
           >
-            <MessageCircle className="w-4 h-4" />
-            <span>RSVP on WhatsApp</span>
-          </a>
+            <CalendarPlus className="w-4 h-4" />
+            <span>Add to Calendar</span>
+          </button>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <button
-              type="button"
-              onClick={handleDownloadIcs}
-              className="min-h-[48px] px-5 py-3 border border-ink/25 text-ink text-[11px] uppercase tracking-[0.2em] flex items-center justify-center gap-2 hover:border-ink transition-colors"
-            >
-              <CalendarPlus className="w-4 h-4" />
-              <span>Add to Calendar</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={handleShare}
-              className="min-h-[48px] px-5 py-3 border border-ink/25 text-ink text-[11px] uppercase tracking-[0.2em] flex items-center justify-center gap-2 hover:border-ink transition-colors"
-            >
-              <Share2 className="w-4 h-4" />
-              <span>Share Invitation</span>
-            </button>
-          </div>
+          <button
+            type="button"
+            onClick={handleShare}
+            className="min-h-[48px] px-5 py-3 border border-ink/25 text-ink text-[11px] uppercase tracking-[0.2em] flex items-center justify-center gap-2 hover:border-ink transition-colors"
+          >
+            <Share2 className="w-4 h-4" />
+            <span>Share Invitation</span>
+          </button>
         </div>
 
         {toastMsg && (
