@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#171717"/>
+  <rect x="24" y="24" width="752" height="472" stroke="#B69A68" stroke-width="1.2" opacity="0.55"/>
+  <!-- Mandap Pillars & Canopy -->
+  <path d="M180 385 V120 M620 385 V120 M145 120 H655" stroke="#FAF9F6" stroke-width="2.2"/>
+  <path d="M235 385 V120 M565 385 V120" stroke="#B69A68" stroke-width="1.2" opacity="0.7"/>
+  <!-- Floral Canopy Swags -->
+  <path d="M180 120 Q290 165 400 125 Q510 165 620 120" stroke="#B69A68" stroke-width="2" fill="none"/>
+  <!-- Sacred Havan Kund & Fire -->
+  <path d="M335 385 L352 340 H448 L465 385 Z" fill="#7C2D12" stroke="#B69A68" stroke-width="1.8"/>
+  <path d="M400 245 C424 282 428 315 400 336 C372 315 376 282 400 245 Z" fill="#F59E0B"/>
+  <path d="M400 274 C412 296 414 316 400 332 C386 316 388 296 400 274 Z" fill="#FEF08A"/>
+  <!-- Kalash Accents -->
+  <circle cx="285" cy="368" r="14" fill="#B69A68"/>
+  <circle cx="515" cy="368" r="14" fill="#B69A68"/>
+  <text x="400" y="452" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="6" fill="#FAF9F6">SHUBH VIVAH MANDAP</text>
+</svg>

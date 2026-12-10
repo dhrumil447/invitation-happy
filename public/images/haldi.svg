@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#F5F2EA"/>
+  <rect x="24" y="24" width="752" height="472" stroke="#B69A68" stroke-width="1.2" opacity="0.6"/>
+  <!-- Warm Sunburst Halo -->
+  <circle cx="400" cy="220" r="145" fill="#EAB308" fill-opacity="0.12"/>
+  <circle cx="400" cy="220" r="105" stroke="#CA8A04" stroke-width="1.4" stroke-dasharray="4 5"/>
+  <!-- Marigold Garlands -->
+  <path d="M120 80 Q260 150 400 95 Q540 150 680 80" stroke="#D97706" stroke-width="2" fill="none"/>
+  <circle cx="200" cy="112" r="11" fill="#F59E0B"/>
+  <circle cx="300" cy="118" r="11" fill="#FACC15"/>
+  <circle cx="400" cy="95" r="13" fill="#EA580C"/>
+  <circle cx="500" cy="118" r="11" fill="#FACC15"/>
+  <circle cx="600" cy="112" r="11" fill="#F59E0B"/>
+  <!-- Two Brass Turmeric Bowls -->
+  <path d="M270 290 H370 C362 330 342 346 320 346 C298 346 278 330 270 290 Z" fill="#B69A68" stroke="#171717" stroke-width="1.4"/>
+  <path d="M282 290 Q320 264 358 290 Z" fill="#EAB308"/>
+  <path d="M430 290 H530 C522 330 502 346 480 346 C458 346 438 330 430 290 Z" fill="#B69A68" stroke="#171717" stroke-width="1.4"/>
+  <path d="M442 290 Q480 264 518 290 Z" fill="#FACC15"/>
+  <text x="400" y="452" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="6" fill="#171717">HALDI BLESSINGS</text>
+</svg>

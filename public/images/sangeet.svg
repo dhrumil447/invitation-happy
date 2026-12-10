@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#171717"/>
+  <rect x="24" y="24" width="752" height="472" stroke="#B69A68" stroke-width="1.2" opacity="0.5"/>
+  <!-- Stage Spotlights -->
+  <polygon points="220,24 110,410 330,410" fill="#B69A68" fill-opacity="0.06"/>
+  <polygon points="580,24 470,410 690,410" fill="#B69A68" fill-opacity="0.06"/>
+  <!-- Royal Dhol Illustration -->
+  <g transform="translate(310, 175)">
+    <rect x="20" y="25" width="140" height="86" rx="14" fill="#7F1D1D" stroke="#B69A68" stroke-width="2"/>
+    <ellipse cx="20" cy="68" rx="14" ry="43" fill="#FAF9F6" stroke="#B69A68" stroke-width="2"/>
+    <ellipse cx="160" cy="68" rx="14" ry="43" fill="#FAF9F6" stroke="#B69A68" stroke-width="2"/>
+    <path d="M38 25 L62 111 L86 25 L110 111 L134 25 L150 111" stroke="#B69A68" stroke-width="1.8" fill="none"/>
+  </g>
+  <!-- Stage Floor Ring -->
+  <ellipse cx="400" cy="365" rx="230" ry="34" stroke="#B69A68" stroke-width="1.5" opacity="0.65"/>
+  <text x="400" y="452" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="6" fill="#FAF9F6">SANGEET NIGHT</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#F2EFE9"/>
+  <rect x="24" y="24" width="752" height="472" stroke="#B69A68" stroke-width="1.2" opacity="0.6"/>
+  <circle cx="400" cy="240" r="155" fill="#166534" fill-opacity="0.06" stroke="#166534" stroke-width="1.2" stroke-dasharray="5 6"/>
+  <circle cx="400" cy="240" r="115" stroke="#B69A68" stroke-width="1.5"/>
+  <!-- Ornate Henna Mandala Petals -->
+  <g stroke="#166534" stroke-width="1.5" fill="#166534" fill-opacity="0.08">
+    <path d="M400 95 C422 145 422 185 400 225 C378 185 378 145 400 95 Z"/>
+    <path d="M400 255 C422 295 422 335 400 385 C378 335 378 295 400 255 Z"/>
+    <path d="M255 240 C305 218 345 218 385 240 C345 262 305 262 255 240 Z"/>
+    <path d="M415 240 C455 218 495 218 545 240 C495 262 455 262 415 240 Z"/>
+  </g>
+  <!-- Botanical Leaves -->
+  <path d="M160 390 Q240 300 310 350" stroke="#166534" stroke-width="1.6"/>
+  <path d="M640 390 Q560 300 490 350" stroke="#166534" stroke-width="1.6"/>
+  <ellipse cx="220" cy="335" rx="18" ry="8" transform="rotate(-30 220 335)" fill="#166534" fill-opacity="0.2"/>
+  <ellipse cx="580" cy="335" rx="18" ry="8" transform="rotate(30 580 335)" fill="#166534" fill-opacity="0.2"/>
+  <circle cx="400" cy="240" r="24" fill="#B69A68" fill-opacity="0.25" stroke="#B69A68" stroke-width="1.5"/>
+  <text x="400" y="452" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="6" fill="#171717">MEHENDI CEREMONY</text>
+</svg>

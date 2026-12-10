@@ -36,7 +36,15 @@ export const weddingConfig = {
   coupleTagline:
     'Two souls, one sacred journey — bound by love, laughter, and blessings.',
 
-  // 3D Models & Fallback Images (swap paths here without editing components)
+  // Event Scene Images (swap with your own .jpg/.png photos in public/images/)
+  eventImages: {
+    ganesha: '/images/ganesha-art.jpg',
+    mehendi: '/images/mehendi.svg',
+    haldi: '/images/haldi.svg',
+    sangeet: '/images/sangeet.svg',
+    baraat: '/images/baraat.svg',
+    vivah: '/images/vivah.svg',
+  },
   models: {
     ganesha: {
       glb: '/models/ganesha.glb',
@@ -53,6 +61,16 @@ export const weddingConfig = {
       fallback: '/images/couple.png',
       alt: '3D Indian wedding couple Meet and Happy in traditional attire',
     },
+  },
+
+  // Marketing / Agency Branding (shown as a sleek top bar & footer CTA)
+  marketing: {
+    enabled: true,
+    brandName: 'Dhrumil Patel',
+    tagline: 'Want a luxury wedding invitation like this?',
+    whatsappNumber: '919512721508', // Your business WhatsApp (country code + number, no +)
+    prefillMessage:
+      'Hi Dhrumil Patel! I saw the Happy & Meet royal wedding invitation and want to get a custom digital invitation made.',
   },
 
   // Wedding Events Timeline

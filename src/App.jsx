@@ -1,38 +1,28 @@
 import { useRef, useState } from 'react';
-import { AnimatePresence, MotionConfig } from 'framer-motion';
-import Intro from './components/Intro';
+import { MotionConfig } from 'framer-motion';
+import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import CoupleSection from './components/CoupleSection';
+import Families from './components/Families';
 import Countdown from './components/Countdown';
 import Events from './components/Events';
 import Venue from './components/Venue';
 import Actions from './components/Actions';
 import Footer from './components/Footer';
-import Particles from './components/Particles';
-import MusicToggle from './components/MusicToggle';
-import { MandalaBackground, OrnamentalFrame } from './components/RoyalDecor';
 
 export default function App() {
-  const [isOpened, setIsOpened] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
   const [audioError, setAudioError] = useState(false);
   const audioRef = useRef(null);
 
   const handleStartMusic = () => {
     const audio = audioRef.current;
-    if (audio && !audioError) {
+    if (audio && !audioError && !isPlaying) {
       audio
         .play()
         .then(() => setIsPlaying(true))
-        .catch(() => {
-          // Gracefully handle missing /music.mp3 or browser autoplay rejection
-          setIsPlaying(false);
-        });
+        .catch(() => setIsPlaying(false));
     }
-  };
-
-  const handleOpenInvitation = () => {
-    setIsOpened(true);
   };
 
   const handleToggleMusic = () => {
@@ -52,52 +42,33 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      {/* Background audio with graceful fallback if public/music.mp3 is absent */}
       <audio
         ref={audioRef}
-        src="/music.mp3"
         loop
         preload="none"
         onError={() => setAudioError(true)}
+      >
+        <source src="/music.mp3" type="audio/mpeg" />
+        <source src="/music.wav" type="audio/wav" />
+      </audio>
+
+      <Navbar
+        isPlaying={isPlaying}
+        hasAudioError={audioError}
+        onToggleMusic={handleToggleMusic}
       />
 
-      {/* Ambient Royal Layers */}
-      <MandalaBackground />
-      <Particles />
+      <main className="w-full min-h-[100dvh]">
+        <Hero onExplore={handleStartMusic} />
+        <CoupleSection />
+        <Families />
+        <Countdown />
+        <Events />
+        <Venue />
+        <Actions />
+      </main>
 
-      {/* Intro Gate */}
-      <AnimatePresence>
-        {!isOpened && (
-          <Intro
-            onOpen={handleOpenInvitation}
-            onStartMusic={handleStartMusic}
-          />
-        )}
-      </AnimatePresence>
-
-      {/* Main Mobile-First Centered Invitation Column */}
-      <div className="relative z-10 min-h-[100dvh] w-full flex justify-center">
-        <OrnamentalFrame />
-
-        <main className="w-full max-w-[430px] min-h-[100dvh] px-2 py-4 relative z-10">
-          <Hero />
-          <CoupleSection />
-          <Countdown />
-          <Events />
-          <Venue />
-          <Actions />
-          <Footer />
-        </main>
-      </div>
-
-      {/* Floating Music Control */}
-      {isOpened && (
-        <MusicToggle
-          isPlaying={isPlaying}
-          hasError={audioError}
-          onToggle={handleToggleMusic}
-        />
-      )}
+      <Footer />
     </MotionConfig>
   );
 }
