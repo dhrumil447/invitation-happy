@@ -17,8 +17,8 @@ export const weddingConfig = {
   eventTime: '12:00 PM Onwards',
 
   // Main Venue Details
-  venueName: '<VENUE NAME, edit me>',
-  venueAddress: '<VENUE ADDRESS, edit me>',
+  venueName: 'Aroda, Gujarat 383110',
+  venueAddress: 'Aroda, Gujarat 383110',
   mapsLink: 'https://maps.app.goo.gl/AEPKZM1dNJarV4Bc7',
   latitude: 23.7533624,
   longitude: 72.9001517,
@@ -61,25 +61,25 @@ export const weddingConfig = {
       name: 'Mehendi',
       date: '07 February 2027',
       time: '1:00 PM Onwards',
-      venue: '<VENUE NAME, edit me>',
+      venue: 'Aroda, Gujarat 383110',
     },
     {
       name: 'Haldi',
       date: '08 February 2027',
       time: '2:00 PM Onwards',
-      venue: '<VENUE NAME, edit me>',
+      venue: 'Aroda, Gujarat 383110',
     },
     {
       name: 'Sangeet',
       date: '08 February 2027',
       time: '7:00 PM Onwards',
-      venue: '<VENUE NAME, edit me>',
+      venue: 'Aroda, Gujarat 383110',
     },
     {
       name: 'Baraat & Shubh Vivah',
       date: '09 February 2027',
       time: '12:00 PM Onwards',
-      venue: '<VENUE NAME, edit me>',
+      venue: 'Aroda, Gujarat 383110',
     },
   ],
 };
