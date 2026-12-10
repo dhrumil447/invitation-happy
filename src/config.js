@@ -24,7 +24,7 @@ export const weddingConfig = {
   longitude: 72.9001517,
 
   // Host Family Names
-  familyNamesGroom: 'Raxaben Hareshbhai Patel',
+  familyNamesGroom: 'Rakshaben Hareshkumar Patel',
   familyNamesBride: 'Hinaben Chandrakant Patel',
 
   // WhatsApp RSVP Number (country code + number, NO "+" or spaces)
