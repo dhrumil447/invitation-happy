@@ -1,0 +1,199 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: hidden;
+  }
+
+  body {
+    font-family: 'Poppins', system-ui, sans-serif;
+    background:
+      radial-gradient(circle at 50% 18%, rgba(16, 78, 66, 0.55) 0%, transparent 55%),
+      linear-gradient(180deg, #0b352d 0%, #051c17 48%, #020c0a 100%);
+    background-attachment: fixed;
+    color: #fdf6ef;
+    overflow-x: hidden;
+    min-height: 100dvh;
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+}
+
+/* Rose-Champagne Gold metallic gradient text effect */
+.text-gold-gradient {
+  background: linear-gradient(
+    135deg,
+    #b28135 0%,
+    #f9e3b8 25%,
+    #e6be7a 50%,
+    #fff4e0 75%,
+    #b28135 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #e6be7a;
+}
+
+.text-gold-shimmer {
+  animation: shimmer 4s ease-in-out infinite;
+}
+
+/* Gold shine sweep on buttons (GPU transform only) */
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shine::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.35) 50%,
+    transparent 100%
+  );
+  transform: translate3d(-160%, 0, 0) skewX(-20deg);
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.btn-shine:hover::after,
+.btn-shine:active::after {
+  transform: translate3d(320%, 0, 0) skewX(-20deg);
+}
+
+/* Equalizer bars for MusicToggle */
+@keyframes eq-bar {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-eq-1 {
+  animation: eq-bar 0.75s ease-in-out infinite;
+  transform-origin: bottom;
+}
+.animate-eq-2 {
+  animation: eq-bar 0.55s ease-in-out 0.15s infinite;
+  transform-origin: bottom;
+}
+.animate-eq-3 {
+  animation: eq-bar 0.85s ease-in-out 0.3s infinite;
+  transform-origin: bottom;
+}
+.animate-eq-4 {
+  animation: eq-bar 0.65s ease-in-out 0.1s infinite;
+  transform-origin: bottom;
+}
+
+/* Pause background CSS animations when tab is hidden */
+html.tab-hidden *,
+html.tab-hidden *::before,
+html.tab-hidden *::after {
+  animation-play-state: paused !important;
+}
+
+/* Hanging Toran gentle swing */
+@keyframes toran-swing {
+  0%, 100% {
+    transform: rotate(-1.5deg);
+  }
+  50% {
+    transform: rotate(1.5deg);
+  }
+}
+
+.animate-toran-swing {
+  animation: toran-swing 5.5s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+/* Diya flame gentle flicker */
+@keyframes diya-flicker {
+  0%, 100% {
+    transform: scaleY(1) scaleX(1) rotate(-1deg);
+    opacity: 0.92;
+  }
+  33% {
+    transform: scaleY(1.12) scaleX(0.94) rotate(1.5deg);
+    opacity: 1;
+  }
+  66% {
+    transform: scaleY(0.92) scaleX(1.04) rotate(-1.5deg);
+    opacity: 0.85;
+  }
+}
+
+.animate-diya-flame {
+  animation: diya-flicker 1.4s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+/* Gentle float for 2D PNG fallback & pedestal */
+@keyframes gentle-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -7px, 0);
+  }
+}
+
+.animate-gentle-float {
+  animation: gentle-float 4s ease-in-out infinite;
+}
+
+/* Luxury emerald velvet glass card */
+.royal-card {
+  background: linear-gradient(
+    155deg,
+    rgba(10, 54, 46, 0.72) 0%,
+    rgba(3, 17, 14, 0.88) 100%
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(230, 190, 122, 0.3);
+  box-shadow:
+    0 18px 40px -12px rgba(0, 0, 0, 0.75),
+    inset 0 1px 0 0 rgba(255, 244, 224, 0.14);
+}
+
+/* Gold divider line */
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(212, 168, 75, 0.65) 50%,
+    transparent 100%
+  );
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

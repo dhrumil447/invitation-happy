@@ -1,0 +1,18 @@
+{
+  "name": "Happy weds Meet — Wedding Invitation",
+  "short_name": "Happy & Meet",
+  "description": "Royal wedding invitation for Happy & Meet on 09 February 2027.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020c0a",
+  "theme_color": "#0b352d",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
